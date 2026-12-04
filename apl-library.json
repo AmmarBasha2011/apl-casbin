@@ -1,0 +1,20 @@
+{
+  "name": "casbin",
+  "package": "casbin",
+  "version": "1.0.0",
+  "title": "مكتبة casbin — مكتبة casbin للغة APL للغة APL",
+  "description": "مكتبة casbin للغة APL. كلمات عربية للغة APL تلف حزمة casbin.",
+  "entry": "casbin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "casbin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "casbin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-casbin"
+}
